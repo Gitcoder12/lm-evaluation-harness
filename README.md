@@ -930,3 +930,9 @@ These extras install dependencies required for specific evaluation tasks:
 - Evaluating a language model on a multiple-choice knowledge benchmark
 - Comparing few-shot and zero-shot prompting
 - Reproducing model scores across a fixed task suite
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
